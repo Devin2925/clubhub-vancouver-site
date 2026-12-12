@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://clubhubvancouver.ca
+Sitemap: https://clubhubvancouver.ca/sitemap.xml

@@ -1,0 +1,2 @@
+:HL["/_next/static/chunks/157dsnxt2lm58.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"venues","param":null,"prefetchHints":0,"slots":{"children":{"name":"venue","param":{"type":"d","key":"queen-s-park-arena","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"sport","param":{"type":"d","key":"hockey","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"eO-Pkxr9r5dj5pn1bkkA-"}

@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[26196,["/_next/static/chunks/035ubwt5l_-qq.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/07_65n~oguj3..js"],"default"]
+3:I[97367,["/_next/static/chunks/035ubwt5l_-qq.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"demoSports":[{"sport":"fitness","count":4677},{"sport":"squash","count":2746},{"sport":"other","count":2399},{"sport":"swimming","count":2053},{"sport":"arts","count":1386},{"sport":"kids","count":1374},{"sport":"yoga","count":1220},{"sport":"table-tennis","count":1085},{"sport":"basketball","count":1053},{"sport":"pickleball","count":999},{"sport":"badminton","count":997},{"sport":"skating","count":934},{"sport":"hockey","count":743},{"sport":"volleyball","count":493},{"sport":"soccer","count":262},{"sport":"tennis","count":75},{"sport":"archery","count":8},{"sport":"curling","count":4}]}],[["$","script","script-0",{"src":"/_next/static/chunks/07_65n~oguj3..js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"eO-Pkxr9r5dj5pn1bkkA-"}
+5:null
