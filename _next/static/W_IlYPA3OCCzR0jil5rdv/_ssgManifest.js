@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fareas\u002F[area]","\u002Fcamps\u002F[season]","\u002Fsports\u002F[sport]","\u002Fsports\u002F[sport]\u002F[activity]","\u002Fvenues\u002F[venue]","\u002Fvenues\u002F[venue]\u002F[sport]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
